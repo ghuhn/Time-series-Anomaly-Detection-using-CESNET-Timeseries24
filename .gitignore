@@ -1,0 +1,16 @@
+# Datasets and intermediate files
+data/
+results/final_scores/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS generated files
+.DS_Store
+Thumbs.db
